@@ -11,7 +11,7 @@ Câu 1:
 
 Câu 2:
 - Trước khi sửa, đường dẫn là "/tim?buoi=sang".
-- Sửa nhãn thành "<label for="q">Từ khóa</label>" và thêm "name="q"" vào ô chữ: "<input id="q" name="q" value="anh pho">".
+- Sửa id="q" thành name="q" và thêm id="tu".
 - Sau khi sửa, đường dẫn là "/tim?q=anh+pho&buoi=sang".
 - Ô đánh dấu không có trong dữ liệu vì checkbox chưa được chọ.
 
