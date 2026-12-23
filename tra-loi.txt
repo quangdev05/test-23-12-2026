@@ -5,6 +5,7 @@ Mã đề A
 
 Câu 1:
 - Có chữ nhưng mất màu vì sai đường dẫn đến file CSS.
+- Sửa thành "<link rel="stylesheet" href="css/style.css">
 - Nếu chỉ sửa màu trong Elements rồi tải lại thì màu đã sửa đó sẽ mất.
 - Để lưu lâu dài em sửa ở file CSS hoặc thẻ style trong head hoặc trực tiếp trong các thẻ html.
 
