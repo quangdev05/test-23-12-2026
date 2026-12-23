@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chụp ảnh phố | Xưởng Nâu</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <span>Xưởng nâu</span>
+      <a href="#dang_ky">Đăng ký</a>
+    </header>
+    <main>
+      <section>
+        <h1>Chụp ảnh phố</h1>
+        <img src="images/cam.svg" alt="Chụp ảnh phố" width="300" />
+        <p>Ánh sáng và góc máy. <strong id="so_cho">Chỉ còn 8 chỗ.</strong></p>
+        <ul>
+          <li>Chụp ngược sáng</li>
+          <li>Bố cục đường phố</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Lịch học</h2>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Ca</th>
+              <th>Giờ</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Sáng</td>
+              <td>08:00</td>
+            </tr>
+            <tr>
+              <td>Chiều</td>
+              <td>14:00</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section>
+        <h2 id="dang_ky">Đăng ký</h2>
+        <form action="/dang-ky" method="POST">
+          <div>
+            <label for="ten">Họ tên</label>
+            <input id="ten" name="ten" type="text" required />
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+          </div>
+          <div>
+            <label for="ca">Ca học</label>
+            <select id="ca" name="ca" required>
+              <option value="sang">Sáng</option>
+              <option value="chieu">Chiều</option>
+            </select>
+          </div>
+          <button type="submit">Giữ chỗ</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>Liên hệ Xưởng Nâu tại sảnh B.</p>
+    </footer>
+  </body>
+</html>

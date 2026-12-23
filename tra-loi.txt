@@ -1,0 +1,19 @@
+Họ tên: Phạm Duy Quang
+Mã sinh viên: B26DTCN157
+Lớp: HN-KS26-CNTT2
+Mã đề A
+
+Câu 1:
+- Có chữ nhưng mất màu vì sai đường dẫn đến file CSS.
+- Nếu chỉ sửa màu trong Elements rồi tải lại thì màu đã sửa đó sẽ mất.
+- Để lưu lâu dài em sửa ở file CSS hoặc thẻ style trong head hoặc trực tiếp trong các thẻ html.
+
+Câu 2:
+- Trước khi sửa, đường dẫn là "/tim?buoi=sang".
+- Sửa nhãn thành "<label for="q">Từ khóa</label>" và thêm "name="q"" vào ô chữ: "<input id="q" name="q" value="anh pho">".
+- Sau khi sửa, đường dẫn là "/tim?q=anh+pho&buoi=sang".
+- Ô đánh dấu không có trong dữ liệu vì checkbox chưa được chọ.
+
+Câu 3:
+- Chữ A có màu teal vì bộ chọn ".note" khớp với nó và có độ ưu tiên cao hơn bộ chọn phần tử "p". Chữ B có màu purple vì chỉ khớp với "p".
+- Thêm ở cuối tệp CSS: ".note { color: navy; }". Quy tắc này có cùng độ ưu tiên với ".note" trước đó và đứng sau nên đổi riêng chữ A thành navy.
